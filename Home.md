@@ -6,6 +6,7 @@ After you put you image on the SD card, drop a shell script name *`firstrun.sh`*
 
 ## Example
 The following example will change the password for the pi user and change the hostname. 
+
     #!/bin/sh
     echo "pi:raspi" | chpasswd
     echo "rpi3" > /etc/hostname
