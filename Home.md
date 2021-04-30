@@ -6,9 +6,9 @@ After you put you image on the SD card, drop a shell script name *`firstrun.sh`*
 
 ## Example
 The following example will change the password for the pi user and change the hostname. 
-`#!/bin/sh
-echo "pi:raspi" | chpasswd
-echo "rpi3" > /etc/hostname`
+    #!/bin/sh
+    echo "pi:raspi" | chpasswd
+    echo "rpi3" > /etc/hostname
 
 ## Technical Details
 A new service is created /etc/systemd/system/startup-script.service that looks for the `firstrun.sh` file on the boot partition. If found, it runs the file, then deletes the files and then reboots.
